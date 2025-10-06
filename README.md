@@ -1,4 +1,4 @@
-# MDIA1620 Class 4
+# MDIA1620 Class 6
 
 ## Level 1
 
